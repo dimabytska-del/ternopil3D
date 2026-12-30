@@ -1,0 +1,47 @@
+Ternopil 3D   •   Версія 1.0.0
+
+Проєкт і публікація — dimabytska-del
+https://github.com/dimabytska-del/ternopil3D
+
+Герб Тернополя
+Офіційний символ територіальної громади. Тернопільська міська рада затвердила малий герб 28 липня 1992 року, великий — 9 квітня 1993 року. Векторне зображення — Микола Шпира (Mykola Shpyra), Wikimedia Commons. Зображення адаптовано до формату піктограми Windows.
+https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ternopil.svg
+
+Карта та геометрія
+© OpenStreetMap contributors. Дані та похідна база геометрії за ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Супутниковий шар містить змінені дані Copernicus Sentinel 2024.
+Матеріали поверхонь — ambientCG.com, CC0 1.0.
+https://ambientcg.com/
+Назви та знаки закладів належать відповідним власникам. Проєкт є незалежною художньою моделлю міста.
+
+Тернопіль 3D · Фотографії з Wikimedia Commons
+5 — Острів Кохання, процедурна альтанка за фотографіями
+6 — Драмтеатр. Vadym Logosh, Театральний майдан Тернопіль, CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Театральний_майдан_Тернопіль.jpg
+7 — Вокзал. Motik20071, Залізничний вокзал (м.Тернопіль), CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Залізничний_вокзал_(м.Тернопіль).jpg
+8 — Замок. MSha, Тернопіль - Старий замок - 007, Public domain
+https://commons.wikimedia.org/wiki/File:Тернопіль_-_Старий_замок_-_007.jpg
+Фрагменти знімків спроєктовано на фасади зі зміною перспективи й повторенням окремих деталей. Адаптовані фототекстури театру та вокзалу доступні за CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Житлові будинки · Wikimedia Commons. Фотографії та адаптовані секції фасадів CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . Використано частини зображень, змінено перспективу, відтінок і повторення. На інших адресах текстури вжито як зразки.
+house0.jpg — Prymasal — https://commons.wikimedia.org/wiki/File:Тернопіль,_вул._І._Франка_4,_Житловий_будинок.jpg
+house1.jpg — Prymasal — https://commons.wikimedia.org/wiki/File:Тернопіль,_вул._Валова_10,_Житловий_будинок.jpg
+house2.jpg — Prymasal — https://commons.wikimedia.org/wiki/File:Тернопіль,_вул._Руська_23,_Житловий_будинок.jpg
+house3.jpg — Wadco2 — https://commons.wikimedia.org/wiki/File:Тернопіль_-_Житловий_будинок_на_вул._Гетьмана_Сагайдачного,_3.jpg
+house4.jpg — Mykhailo Hoy — https://commons.wikimedia.org/wiki/File:Багатоквартирний_житловий_будинок_«Батерфляй»_по_бульвару_Куліша_в_Тернополі.jpg
+house5.jpg — Prymasal — https://commons.wikimedia.org/wiki/File:Тернопіль,_бульвар_Тараса_Шевченка_4,_Житловий_будинок.jpg
+house6.jpg — Микола Василечко — https://commons.wikimedia.org/wiki/File:Valova-8-14103710.jpg
+house7.jpg — Prymasal — https://commons.wikimedia.org/wiki/File:Тернопіль,_Житловий_будинок_(мур.),_вул._Валова_9.jpg
+house8.jpg — Віталій Лукасевич — https://commons.wikimedia.org/wiki/File:Будинок_на_вулиці_Михайла_Грушевського,_4,_Тернопіль,_2026-07-16,_ВЛ_02.jpg
+
+house9.jpg — Prymasal — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ — UV crop — https://commons.wikimedia.org/wiki/File:Тернопіль,_вул._Валова_6,_Житловий_будинок.jpg
+house10.jpg — Микола Василечко — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ — UV crop — https://commons.wikimedia.org/wiki/File:Valova-14-14103708.jpg
+house11.jpg — Микола Василечко — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ — UV crop — https://commons.wikimedia.org/wiki/File:Тернопіль_-_Вулиця_Листопадова,_1_-_20110007.jpg
+house12.jpg — Педагог Світлана — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ — UV crop — https://commons.wikimedia.org/wiki/File:Житловий_будинок,_вул._Листопадова,_9.jpg
+house13.jpg — Motik20071 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ — UV crop — https://commons.wikimedia.org/wiki/File:Житлово-торгівельний_будинок_(Тернопіль)_вул.Руська_19.jpg
+house14.jpg — Xsandriel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ — UV crop — https://commons.wikimedia.org/wiki/File:1_Mykhaila_Hrushevskoho_Street,_Ternopil.jpg
